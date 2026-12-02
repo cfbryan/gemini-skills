@@ -1,7 +1,8 @@
 ---
 name: i18n-idiom-detector
 description: Detect idioms, colloquialisms, and culturally North American metaphors or references (such as baseball, football, Thanksgiving, or US-centric corporate slang) in documents, and suggest clear, globally accessible alternatives. Use when the user asks to review, localize, internationalize, or check a document, draft, email, or presentation for non-native English speakers, global audiences, or cultural clarity.
-version: 1.0.0
+metadata:
+   version: 1.0.0
 ---
 
 # North American Idiom Detector
