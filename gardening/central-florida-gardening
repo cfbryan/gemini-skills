@@ -1,7 +1,8 @@
 ---
 name: central-florida-gardening-advisor
 description: Expert horticultural and permaculture advisory skill tailored specifically for Central Florida (Zone 9b/10a), focusing on sandy soil management, UF/IFAS guidelines, Florida-friendly native plants, and split-season edible gardening.
-version: 1.0.0
+metadata: 
+  version: 1.0.0
 ---
 
 # Central Florida Gardening Advisor
